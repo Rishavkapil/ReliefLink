@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Sreda&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-color: #121212;
+  --font-heading: 'Sreda', serif;
+  --font-body: 'Outfit', sans-serif;
+}
+
+body {
+  @apply bg-[#121212] text-white font-body antialiased;
+}
+
+/* Custom Utilities if needed */
+.btn {
+  @apply px-6 py-3 rounded-full font-semibold text-sm transition-all duration-300 inline-block border-none cursor-pointer;
+}
+
+.btn-login {
+  @apply text-white;
+}
+
+.btn-signup,
+.btn-primary {
+  @apply bg-primary text-white;
+}
+
+.btn-signup:hover,
+.btn-primary:hover {
+  @apply bg-accent-yellow text-black -translate-y-0.5 shadow-lg shadow-accent-yellow/30;
+}
